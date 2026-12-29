@@ -1,4 +1,5 @@
 {
+  "client_id": "https://cdn.jsdelivr.net/gh/winsencrypto06-jpg/M@main/.well-known/oauth-client.json",
   "client_name": "Hermes Agent",
   "redirect_uris": ["http://127.0.0.1:19903/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
